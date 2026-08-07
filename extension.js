@@ -41,6 +41,10 @@ async function refresh() {
         ? "$(git-pull-request-closed)"
         : "$(git-pull-request)";
     statusBarItem.text = `${icon} PR #${pr.number}`;
+    // VS Code only permits warningBackground or errorBackground here
+    statusBarItem.backgroundColor = new vscode.ThemeColor(
+      "statusBarItem.warningBackground"
+    );
     statusBarItem.tooltip = `${pr.title}\n${pr.url}\nClick to open on GitHub`;
     statusBarItem.show();
   } catch {

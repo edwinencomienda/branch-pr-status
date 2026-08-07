@@ -9,7 +9,7 @@ Shows the current branch's GitHub pull request in the VS Code status bar. Click 
 ## How it works
 
 - On startup, branch change, or every 60s, it runs `gh pr view` in the workspace to find a PR for the current branch.
-- If a PR exists, the status bar shows `PR #<number>` (icon reflects open/merged/closed). Clicking opens it in your browser.
+- If a PR exists, the status bar shows `PR #<number>` with a highlighted (warning-colored) background (icon reflects open/merged/closed). Clicking opens it in your browser.
 - If there's no PR, the item is hidden.
 
 ## Commands
